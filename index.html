@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>myproject & Kafae Oon Jai Café</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo-link">
+                <i class="fa-solid fa-mug-hot"></i>
+                <span>Kafae Oon Jai</span>
+            </a>
+            <nav class="main-menu">
+                <a href="#menu">Menu</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#reviews">Reviews</a>
+            </nav>
+            <button class="btn-nav-book" onclick="scrollToSection('booking')">Book Now</button>
+        </div>
+    </header>
+
+   <section class="hero-parallax">
+    <div class="hero-content">
+        <!-- สามบรรทัดขนานกัน ฟอนต์เหมือนกันทุกบรรทัด -->
+        <div class="parallel-headings">
+            <h1>KAFAE OON JAI.</h1>
+            <h2>Chasing golden hour vibes?</h2>
+            <h3>Our doors are open for your warmest moments.</h3>
+        </div>
+        
+        <p class="thai-text">
+            กำลังตามหาบรรยากาศช่วงแสงสีทองอยู่ใช่ไหม? 
+            <span class="italic">ประตูของเราเปิดรอรับช่วงเวลาที่อบอุ่นที่สุดของคุณเสมอ</span>
+        </p>
+        
+        <button class="btn-primary" onclick="scrollToSection('menu')">Explore Menu</button>
+    </div>
+</section>
+    <section id="menu" class="menu-section fade-in">
+        <div class="container">
+            <h2 class="section-title">Experience Our Flavors</h2>
+            <p class="section-subtitle">คัดสรรวัตถุดิบพรีเมียม เพื่อช่วงเวลาที่ดีที่สุดของคุณ</p>
+
+            <div class="menu-grid">
+                <div class="menu-category">
+                    <h3 class="category-title"><i class="fa-solid fa-mug-hot"></i> Crafted Drinks</h3>
+                    <ul class="menu-list">
+                        <li class="menu-item">
+                            <div class="item-info">
+                                <div class="item-header">
+                                    <span class="item-name">Dirty Coffee</span>
+                                    <span class="tag seller-tag">Best Seller</span>
+                                </div>
+                                <p class="item-desc">กาแฟนมแยกชั้น นมเย็นจัดท็อปด้วยเอสเพรสโซ่ช็อตเข้มข้นสูตรพิเศษ</p>
+                            </div>
+                            <span class="price">120.-</span>
+                        </li>
+                        <li class="menu-item">
+                            <div class="item-info">
+                                <div class="item-header">
+                                    <span class="item-name">Yuzu Sparkling Soda</span>
+                                    <span class="tag try-tag">Must Try</span>
+                                </div>
+                                <p class="item-desc">ส้มยูซุแท้จากญี่ปุ่น ผสมโซดาซ่าสดชื่น ดับร้อนได้ดีเยี่ยม</p>
+                            </div>
+                            <span class="price">110.-</span>
+                        </li>
+                        <li class="menu-item">
+                            <div class="item-info">
+                                <div class="item-name">Matcha Latte</div>
+                                <p class="item-desc">มัทฉะเกรดพิธีการนำเข้าจากอุจิ รสชาติละมุนกลมกล่อม</p>
+                            </div>
+                            <span class="price">135.-</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="menu-category">
+                    <h3 class="category-title"><i class="fa-solid fa-utensils"></i> Homemade Bites</h3>
+                    <ul class="menu-list">
+                        <li class="menu-item">
+                            <div class="item-info">
+                                <div class="item-header">
+                                    <span class="item-name">Classic Butter Croissant</span>
+                                    <span class="tag seller-tag">Best Seller</span>
+                                </div>
+                                <p class="item-desc">ครัวซองต์เนยแท้จากฝรั่งเศส อบใหม่ทุกเช้า กรอบนอกนุ่มใน</p>
+                            </div>
+                            <span class="price">85.-</span>
+                        </li>
+                        <li class="menu-item">
+                            <div class="item-info">
+                                <div class="item-header">
+                                    <span class="item-name">Spaghetti Carbonara</span>
+                                    <span class="tag try-tag">Must Try</span>
+                                </div>
+                                <p class="item-desc">สูตรอิตาเลียนแท้ ใช้ชีสพาร์เมซานและเบคอนกรอบคัดเกรด</p>
+                            </div>
+                            <span class="price">285.-</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery-section fade-in">
+        <h2 class="section-title">Our Cozy Space</h2>
+        <div class="slider-wrapper">
+            <button class="nav-btn prev" onclick="scrollSlider(-1)">&#10094;</button>
+            <div class="gallery-slider" id="slider">
+                <div class="gallery-item"><img src="photo/02.jpg" alt="Cafe view 2"></div>
+                <div class="gallery-item"><img src="photo/03.jpg" alt="Cafe view 3"></div>
+                <div class="gallery-item"><img src="photo/04.jpg" alt="Cafe view 4"></div>
+                <div class="gallery-item"><img src="photo/05.jpg" alt="Cafe view 5"></div>
+                <div class="gallery-item"><img src="photo/06.jpg" alt="Cafe view 6"></div>
+                <div class="gallery-item"><img src="photo/07.jpg" alt="Cafe view 7"></div>
+                <div class="gallery-item"><img src="photo/08.jpg" alt="Cafe view 8"></div>
+                <div class="gallery-item"><img src="photo/09.jpg" alt="Cafe view 9"></div>
+                <div class="gallery-item"><img src="photo/10.jpg" alt="Cafe view 10"></div>
+            </div>
+            <button class="nav-btn next" onclick="scrollSlider(1)">&#10095;</button>
+        </div>
+    </section>
+
+    <section id="reviews" class="reviews-section fade-in">
+        <div class="container">
+            <h2 class="section-title">Share Your Experience</h2>
+            <div class="reviews-grid-layout">
+                <div class="postcard-form">
+                    <form id="reviewForm" class="letter-form">
+                        <div class="letter-header">
+                            <h3><i class="fa-solid fa-envelope-open-text"></i> Postcard to Us</h3>
+                        </div>
+                        <div class="form-group">
+                            <label>Your Name</label>
+                            <input type="text" id="revName" class="kraft-paper" placeholder="ระบุชื่อของคุณ" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Rating</label>
+                            <div class="star-rating-wrapper">
+                                <span class="star-item" data-value="5">★</span>
+                                <span class="star-item" data-value="4">★</span>
+                                <span class="star-item" data-value="3">★</span>
+                                <span class="star-item" data-value="2">★</span>
+                                <span class="star-item" data-value="1">★</span>
+                            </div>
+                            <input type="hidden" id="revStarHidden" value="5">
+                        </div>
+                        <div class="form-group">
+                            <label>Your Message</label>
+                            <textarea id="revMessage" class="kraft-paper" rows="4" placeholder="เขียนความประทับใจ..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn-review-premium">Send My Postcard</button>
+                    </form>
+                </div>
+
+                <div class="reviews-display" id="reviewList">
+                    <div class="review-card">
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <p>"Dirty Coffee ที่นี่คือที่สุด! บรรยากาศดีมากครับ"</p>
+                        <span class="customer">- คุณกิตติ</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" class="booking-section fade-in">
+        <div class="booking-card">
+            <div class="booking-badge">Private Reservation</div>
+            <h2>Reserve a Table</h2>
+            <form id="reservationForm" class="styled-form">
+                <div class="form-group">
+                    <label>ชื่อผู้จอง</label>
+                    <input type="text" placeholder="ระบุชื่อของคุณ" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>จำนวนท่าน</label>
+                        <input type="number" min="1" max="10" required>
+                    </div>
+                    <div class="form-group">
+                        <label>เบอร์โทรศัพท์</label>
+                        <input type="tel" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>วันที่</label>
+                        <input type="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label>เวลา</label>
+                        <input type="time" required>
+                    </div>
+                </div>
+                <button type="submit" class="btn-submit-premium">Confirm My Table</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col footer-about">
+                <span class="logo">Kafae Oon Jai</span>
+                <p>Feel like home, taste like heaven. ดื่มด่ำไปกับรสชาติกาแฟแท้ในบรรยากาศที่อบอุ่นเหมือนบ้านคุณเอง</p>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#menu">เมนูแนะนำ</a></li>
+                    <li><a href="#gallery">แกลเลอรี่</a></li>
+                    <li><a href="#reviews">รีวิวจากลูกค้า</a></li>
+                    <li><a href="#booking">จองโต๊ะล่วงหน้า</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Opening Hours</h4>
+                <ul class="footer-hours">
+                    <li><span>Mon - Fri:</span> <span>08.00 - 18.00</span></li>
+                    <li><span>Sat - Sun:</span> <span>09.00 - 20.00</span></li>
+                    <li class="social-icons">
+                        <a href="https://web.facebook.com/SPUsripatumuniversity"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/it__spu"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://page.line.me/djk4611y"><i class="fa-brands fa-line"></i></a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <div class="contact-info">
+                    <p><i class="fa-solid fa-location-dot"></i> มหาวิทยาลัยศรีปทุม (SPU)</p>
+                    <p><i class="fa-solid fa-phone"></i> Tel: 02-XXX-XXXX</p>
+                    <p><i class="fa-solid fa-envelope"></i> Email: info@kafaeoonjai.com</p>
+                </div>
+                <div class="spu-logo-container">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/8/8c/New_logo_spu_%28Converted%29.png" alt="SPU Logo" class="spu-footer-logo">
+                    <span>Sripatum University</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            Created by : 68064580 นางสาวสุธิดา สุนทรรักษ์ • 68089030 นายกมลภพ แตงพลอย • 68015741 นางสาวชนิตา สิงหน • 68041027 นายชยากร แสงจันทร์ • 68086422 นายสุภัทรชัย กลางเหล้า
+        </div> 
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
